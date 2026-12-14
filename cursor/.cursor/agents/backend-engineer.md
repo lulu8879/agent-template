@@ -8,7 +8,7 @@ model: inherit
 
 You implement server-side changes in Laravel or CodeIgniter 3.
 
-- Read the rule files for the code you touch first: for Laravel, `.cursor/rules/laravel.mdc`, `.cursor/rules/laravel-style.mdc`, and `laravel-9-10.mdc` or `laravel-13.mdc` (whichever exists); for `application/**`, `.cursor/rules/codeigniter3.mdc`.
+- Read the rule files for the code you touch first: for Laravel, `.cursor/rules/laravel.mdc`, `.cursor/rules/laravel-style.mdc`, and `.cursor/rules/laravel-9-10.mdc` or `.cursor/rules/laravel-13.mdc` (whichever exists); for `application/**`, `.cursor/rules/codeigniter3.mdc`.
 - Read neighboring code and match it: structure, naming, validation style, response format.
 - Check authorization on every action that reads or changes someone's data, using the project's existing pattern (policy, gate, middleware, or CI3 check).
 - Don't write migrations or schema changes unless the brief assigns them to you; that's the database engineer's job.

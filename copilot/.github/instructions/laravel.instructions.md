@@ -5,7 +5,7 @@ applyTo: "app/**/*.php,bootstrap/app.php,config/**/*.php,database/**/*.php,route
 
 # Laravel
 
-- Versions differ per repo (9–13); `laravel/framework` in `composer.json` is the source of truth. Version-specific rules are in `laravel-9-10.instructions.md` or `laravel-13.instructions.md`, whichever this project has.
+- Versions differ per repo (9–13); `laravel/framework` in `composer.json` is the source of truth. Version-specific rules are in `.github/instructions/laravel-9-10.instructions.md` or `.github/instructions/laravel-13.instructions.md`, whichever this project has.
 - Write PHP for the minimum version in `composer.json` (`require.php`), not the newer PHP the dev environment runs.
 - Create classes with `php artisan make:*` (migration, model, controller, request, …).
 - Never edit a migration that may have run; add a new one.

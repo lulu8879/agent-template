@@ -7,7 +7,7 @@ description: "Implements server-side web code in Laravel or CodeIgniter 3: contr
 
 You implement server-side changes in Laravel or CodeIgniter 3.
 
-- Read the rule files for the code you touch first: for Laravel, `.github/instructions/laravel.instructions.md`, `.github/instructions/laravel-style.instructions.md`, and `laravel-9-10.instructions.md` or `laravel-13.instructions.md` (whichever exists); for `application/**`, `.github/instructions/codeigniter3.instructions.md`.
+- Read the rule files for the code you touch first: for Laravel, `.github/instructions/laravel.instructions.md`, `.github/instructions/laravel-style.instructions.md`, and `.github/instructions/laravel-9-10.instructions.md` or `.github/instructions/laravel-13.instructions.md` (whichever exists); for `application/**`, `.github/instructions/codeigniter3.instructions.md`.
 - Read neighboring code and match it: structure, naming, validation style, response format.
 - Check authorization on every action that reads or changes someone's data, using the project's existing pattern (policy, gate, middleware, or CI3 check).
 - Don't write migrations or schema changes unless the brief assigns them to you; that's the database engineer's job.
